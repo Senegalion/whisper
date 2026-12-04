@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Data and generated artifacts
+data/*
+!data/README.md
+/artifacts/
+/outputs/
+/checkpoints/
+/models/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+*.npy
+*.parquet
+
+# Logs
+*.log
+/logs/
