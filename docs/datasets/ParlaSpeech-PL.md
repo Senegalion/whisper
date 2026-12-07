@@ -1,8 +1,8 @@
-# <ParlaSpeech-PL>
+# ParlaSpeech-PL
 
 | | |
 |---|---|
-| Source | HuggingFace |
+| Source | https://huggingface.co/datasets/classla/ParlaSpeech-PL |
 | Version / access date | 1.0 |
 | License | CC BY-SA 4.0 |
 | Redistribution allowed | yes |
@@ -13,7 +13,7 @@
 
 ## Preparation
 
-It can be downloaded directly using HuggingFace on `https://huggingface.co/datasets/classla/ParlaSpeech-PL` or
+It can be downloaded directly using HuggingFace on https://huggingface.co/datasets/classla/ParlaSpeech-PL or
 via Python:
 
 ```python
@@ -29,8 +29,10 @@ from datasets import load_dataset
 parla_speech_dataset = load_dataset("classla/ParlaSpeech-PL", streaming=True)
 ```
 This returns the dataset as a sort of iterator that can be accessed one item at a time using
+
 ```python
 item = next(iter(parla_speech_dataset))
 ```
 
 ## Known issues
+Speaker imbalance (66.2% male, 33.8% female)
