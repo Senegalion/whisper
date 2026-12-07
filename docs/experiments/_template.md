@@ -1,16 +1,25 @@
-# <YYYY-MM-DD> <short name>
+<!-- Copy to docs/experiments/<YYYY-MM-DD>-<short-name>.md and fill in. -->
 
-Copy this file as `docs/experiments/<date>-<short-name>.md`.
+# YYYY-MM-DD Experiment name
 
-**Question:** what we wanted to find out.
+## Question
 
-**Setup:** dataset + version, model + version, config, seed, commit hash, hardware.
+<!-- What we wanted to find out. -->
 
-**How to reproduce:**
+## Setup
+
+<!-- Dataset + version, model + version, config, random seed, commit hash, hardware (CPU/GPU). -->
+
+## How to reproduce
 
 ```bash
+# exact commands
 ```
 
-**Results:** numbers, including the ones that didn't work out.
+## Results
 
-**Conclusions / next steps:**
+<!-- Numbers and plots. Include what didn't work. -->
+
+## Conclusions
+
+<!-- What we learned and what to try next. -->
