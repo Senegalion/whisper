@@ -18,12 +18,14 @@ via Python:
 
 ```python
 from datasets import load_dataset
+
 parla_speech_dataset = load_dataset("classla/ParlaSpeech-PL")
 ```
 **Warning**, this will download **whole** dataset (60.8GB !!!). To avoid that one can use `streaming` argument:
 
 ```python
 from datasets import load_dataset
+
 parla_speech_dataset = load_dataset("classla/ParlaSpeech-PL", streaming=True)
 ```
 This returns the dataset as a sort of iterator that can be accessed one item at a time using
